@@ -108,11 +108,16 @@ javap -v build/classes/kotlin/main/ua/kpi/comsys/polyglot/kotlin/ProductCatalogO
 ## Результати роботи
 
 ### Запуск головного застосунку `HybridApp` (`.\gradlew.bat run`)
+<img width="974" height="228" alt="изображение" src="https://github.com/user-attachments/assets/32fe9d3e-a4c4-4b53-8ab6-58360a7f113f" />
 
 ### Верифікація версії байткоду Kotlin (`javap -v` → `major version: 69`)
+<img width="974" height="57" alt="изображение" src="https://github.com/user-attachments/assets/97672041-3063-4bdc-a95e-53d1d51cfca1" />
 
 ### Запуск юніт-тестів у IntelliJ IDEA
+<img width="974" height="320" alt="изображение" src="https://github.com/user-attachments/assets/8805a7cd-ac62-4bb9-b4b8-d38f0d263a6b" />
 
 ### Збірка та виконання тестів у консолі через Gradle
+<img width="974" height="127" alt="изображение" src="https://github.com/user-attachments/assets/817f24e2-e805-4335-b045-4e3076bdf82c" />
 
 ### Згенерований HTML-звіт JUnit 5 (`build/reports/tests/test/index.html`)
+<img width="974" height="344" alt="изображение" src="https://github.com/user-attachments/assets/e765fe7f-3a80-44ab-94eb-f890764b8e69" />
